@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:0e75b6&height=200&section=header&text=Krishna&fontColor=ffffff&fontSize=60&fontAlignY=35&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:0e75b6&height=180&section=header&animation=fadeIn" alt="header" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Krishna;This+is+my+secondary+account;Main+projects+live+at+%40sriksven" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Krishna;Welcome+to+my+GitHub" alt="typing intro" />
 </p>
 
 <p align="center">
@@ -11,13 +11,8 @@
 </p>
 
 <p align="center">
-  This is my secondary account. Most of what I build lives on my main account,
-  <a href="https://github.com/sriksven"><b>@sriksven</b></a>, where I keep my personal projects and hobby work.
-</p>
-
-<p align="center">
   <a href="https://github.com/sriksven">
-    <img src="https://img.shields.io/badge/Visit%20Main%20Account-sriksven-181717?style=for-the-badge&logo=github" alt="visit main account" />
+    <img src="https://img.shields.io/badge/More%20Projects-sriksven-181717?style=for-the-badge&logo=github" alt="more projects" />
   </a>
 </p>
 
@@ -30,7 +25,7 @@
 
 ---
 
-<h2 align="center">This Account &middot; @srikscode</h2>
+<h2 align="center">@srikscode</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=srikscode&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="srikscode stats" />
@@ -51,7 +46,7 @@
 
 ---
 
-<h2 align="center">Main Account &middot; @sriksven</h2>
+<h2 align="center">@sriksven</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sriksven&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="sriksven stats" />
